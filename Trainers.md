@@ -1,0 +1,1 @@
+Here are the trainers listed including their Pkmn-Team:
