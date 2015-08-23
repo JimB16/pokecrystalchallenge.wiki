@@ -109,6 +109,7 @@ constants/map_constants.asm
 	const SPRITE_STANDING_YOUNGSTER ; 66    
 
 gfx/pics/trainer_pic_pointers.asm  (gfx/pics.asm)  
+http://pokemon.wikia.com/wiki/Category:GSC_Trainer_sprites?display=exhibition&sort=mostvisited  
   
 	add_pic FalknerPic
 	add_pic WhitneyPic
@@ -178,4 +179,6 @@ gfx/pics/trainer_pic_pointers.asm  (gfx/pics.asm)
 	add_pic GruntfPic
 	add_pic MysticalmanPic
   
-SPRITE_YOUNGSTER  
+# Programmer Jim
+* SPRITE_YOUNGSTER
+* 
