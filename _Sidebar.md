@@ -1,3 +1,5 @@
 * [[Home]]
 * [[Link Collection]]
+* [[Script]]
+* [[Trainers]]
 * [[Use Git]]
