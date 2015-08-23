@@ -1,0 +1,1 @@
+Here should be the text and script of the game.
