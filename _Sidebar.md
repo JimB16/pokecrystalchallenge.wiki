@@ -2,4 +2,5 @@
 * [[Link Collection]]
 * [[Script]]
 * [[Trainers]]
+* [[New Functions]]
 * [[Use Git]]
