@@ -1,4 +1,4 @@
-http://guides.railsgirls.com/github/
+http://guides.railsgirls.com/github/<br>
 git status
 git add
 git commit -m "first commit"
