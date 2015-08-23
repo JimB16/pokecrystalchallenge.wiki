@@ -6,6 +6,6 @@ git remote add origin https://github.com/username/rails-girls.git<br>
 git push -u origin master  
   
 https://help.github.com/articles/syncing-a-fork/  
-git fetch upstream
-git checkout master
-git merge upstream/master
+git fetch upstream  
+git checkout master  
+git merge upstream/master  
