@@ -1,7 +1,7 @@
 Here are the trainers listed including their Pkmn-Team:  
   
 constants/map_constants.asm  
-http://www.spriters-resource.com/game_boy_advance/pokeem/sheet/8329/  
+  
   
     ; sprites
 	const_def
@@ -180,6 +180,6 @@ http://pokemon.wikia.com/wiki/Category:GSC_Trainer_sprites?display=exhibition&so
 	add_pic GruntfPic
 	add_pic MysticalmanPic
   
-# Programmer Jim
-* SPRITE_YOUNGSTER
-* 
+## Programmer Jim
+* SPRITE_COOLTRAINER_M | SPRITE_YOUNGSTER
+* CooltrainermPic | YoungsterPic
