@@ -1,3 +1,3 @@
-Welcome to the pokecrystalchallenge wiki!
-
-[Use Git]
+Welcome to the pokecrystalchallenge wiki!  
+  
+[[Use Git]]
