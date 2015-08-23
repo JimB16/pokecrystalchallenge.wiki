@@ -1,6 +1,7 @@
 Here are the trainers listed including their Pkmn-Team:  
   
 constants/map_constants.asm  
+http://www.spriters-resource.com/game_boy_advance/pokeem/sheet/8329/  
   
     ; sprites
 	const_def
