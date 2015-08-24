@@ -183,3 +183,9 @@ http://pokemon.wikia.com/wiki/Category:GSC_Trainer_sprites?display=exhibition&so
 ## Programmer Jim
 * SPRITE_COOLTRAINER_M | SPRITE_YOUNGSTER
 * CooltrainermPic | YoungsterPic
+  
+  
+Nidoking @ Leftovers, Earthquake, Lovely Kiss, Ice Beam, Thunder/Thunderbolt
+Vaporeon @ Leftovers, Surf/Hydro Pump, Growth, Rest, Sleep Talk/Acid Armor
+Exeggutor @ Leftovers, Psychic, Giga Drain/Hidden Power Fire, Sleep Powder/Stun Spore, Explosion
+Zapdos @ Leftovers, Thunder/Thunderbolt, Hidden Power Ice/Hidden Power Water, Rest, Sleep Talk
