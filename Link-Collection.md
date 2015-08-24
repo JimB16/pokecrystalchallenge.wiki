@@ -7,3 +7,5 @@
 * MoveSets
   * http://www.gamefaqs.com/gbc/375087-pokemon-crystal-version/faqs/13668
   * http://www.smogon.com/dex/gs/pokemon/
+* Pokémon GSC Competitive Guide - Episode 2: General Aspects of the Metagame 
+  * https://www.youtube.com/watch?v=cK48b26E_eQ
