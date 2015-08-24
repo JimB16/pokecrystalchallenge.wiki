@@ -15,7 +15,10 @@ Receptionist (SPRITE_RECEPTIONIST):
 > Tiers exist to promote balanced gameplay.  
 > OU stands for OverUsed and is the main metagame. It is the balanced tier that bans as few #MON as possible. In this game that means you can't use Mewtwo, Mew, Lugia and Ho-Oh. These #MON are seen as too strong and if they're allowed they would lead to an unbalanced metagame.  
 >  
-> **Clauses:**
+> **Clauses:**  
+> Clauses are several rules that serve to stop some over-powerful strategies and to reduce the role of luck in a match, so that the game is more enjoyable.
+> We are still trying to enforce this rules automatically, so you can't cheat that easy.
+>
 > * OHKO Clause
 >   * One-Hit KO moves are not allowed.
 > * Species Clause
