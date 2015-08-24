@@ -182,7 +182,7 @@ http://pokemon.wikia.com/wiki/Category:GSC_Trainer_sprites?display=exhibition&so
   
 ## Programmer Jim
 * SPRITE_COOLTRAINER_M | SPRITE_YOUNGSTER
-* CooltrainermPic | YoungsterPic
+* CooltrainermPic | YoungsterPic  
   
   
 * Nidoking @ Leftovers
