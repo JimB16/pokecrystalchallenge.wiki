@@ -14,7 +14,8 @@
   * map_header ; label, tileset, permission, location, music, phone service flag, time of day, fishing group
 * maps/second_map_headers.asm  
   * map_header_2 and connections (to north, east, south and west)
-  * ; label, map, border block, connections
+  * map_header_2 ; label, map, border block, connections
+  * connection ; north/south/east/west, map id, map label (eventually will be rolled into map id), x/y, offset?, strip length, this map id
 * maps.asm  
   * includes all MapScript-files (INCLUDE maps/NewBarkTown.asm)  
 * wram.asm  
