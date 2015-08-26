@@ -1,16 +1,16 @@
-maps/NewBarkTown.asm  
-* includes the scripts, etc.  
-maps/NewBarkTown.blk  
-* the graphic/collision data  
-engine/landmarks.asm  
-engine/map_triggers.asm  
-maps/blockdata_1.asm or maps/blockdata_2.asm  
-* incbin blockdata (.blk-files)  
-maps/map_headers.asm  
-* set the map_header  
-maps/second_map_headers.asm  
-* map_header_2 and connections (to north, east, south and west)
-maps.asm  
-* includes all MapScript-files (INCLUDE maps/NewBarkTown.asm)  
-wram.asm  
-* for every trigger you have to reserve a byte  
+* maps/NewBarkTown.asm  
+  * includes the scripts, etc.  
+* maps/NewBarkTown.blk  
+  * the graphic/collision data  
+* engine/landmarks.asm  
+* engine/map_triggers.asm  
+* maps/blockdata_1.asm or maps/blockdata_2.asm  
+  * incbin blockdata (.blk-files)  
+* maps/map_headers.asm  
+  * set the map_header  
+* maps/second_map_headers.asm  
+  * map_header_2 and connections (to north, east, south and west)
+* maps.asm  
+  * includes all MapScript-files (INCLUDE maps/NewBarkTown.asm)  
+* wram.asm  
+  * for every trigger you have to reserve a byte  
