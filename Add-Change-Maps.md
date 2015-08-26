@@ -1,3 +1,4 @@
+* macros/map.asm
 * maps/NewBarkTown.asm  
   * includes the scripts, etc.  
 * maps/NewBarkTown.blk  
@@ -8,6 +9,7 @@
   * incbin blockdata (.blk-files)  
 * maps/map_headers.asm  
   * set the map_header  
+    > ; label, tileset, permission, location, music, phone service flag, time of day, fishing group
 * maps/second_map_headers.asm  
   * map_header_2 and connections (to north, east, south and west)
 * maps.asm  
