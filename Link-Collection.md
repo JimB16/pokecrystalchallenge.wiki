@@ -1,3 +1,5 @@
+* Images
+  * http://strategywiki.org/wiki/Category:Pok%C3%A9mon_Gold_and_Silver_images
 * GameBoy
   * http://bgb.bircd.org/pandocs.htm
 * General
