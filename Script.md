@@ -1,5 +1,10 @@
 Here should be the text and script of the game.  
   
+### Intro:  
+  
+The player is waked by his/her friends, that they just arrived at the island.  
+The player is leaving then leaving his room and the ship to go to the hotel that is reserved for the participants of the tournament.  
+  
 ### In-Game Explanation of the GSC-Metagame and it's rules:  
   
 Sources:  
