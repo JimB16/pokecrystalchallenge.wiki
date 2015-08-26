@@ -2,5 +2,6 @@
 * [[Link Collection]]
 * [[Script]]
 * [[Trainers]]
+* [[Add and Change Maps]]
 * [[New Functions]]
 * [[Use Git]]
