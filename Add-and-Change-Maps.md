@@ -11,7 +11,8 @@
 * maps/blockdata_1.asm or maps/blockdata_2.asm  
   * incbin blockdata (.blk-files)  
 * maps/map_headers.asm  
-  * map_header ; label, tileset, permission, location, music, phone service flag, time of day, fishing group
+  * map_header ; label, tileset, permission, location, music, phone service flag, time of day, fishing group  
+  * ordered by mapgroups
 * maps/second_map_headers.asm  
   * map_header_2 and connections (to north, east, south and west)
   * map_header_2 ; label, map, border block, connections
