@@ -20,3 +20,7 @@
   * includes all MapScript-files (INCLUDE maps/NewBarkTown.asm)  
 * wram.asm  
   * for every trigger you have to reserve a byte  
+  
+###Used Sprites on Map:  
+* main.asm  
+  * Labels: OutdoorSprites, IndoorSprites
