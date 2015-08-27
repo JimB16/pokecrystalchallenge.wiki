@@ -1,7 +1,7 @@
 Here should be the text and script of the game.  
   
 ### Ideas for places:  
-* Hotel were ever trainer in the game has a room.  
+* Hotel were every trainer in the game has a room.  
   * with lake behind where everybody can relax  
 * Smogon University (where the player can find tips to beat the game)  
 * Battle Arena (where the tournament is held)  
