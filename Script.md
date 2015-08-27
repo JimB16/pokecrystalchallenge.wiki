@@ -1,5 +1,12 @@
 Here should be the text and script of the game.  
   
+### Ideas for places:  
+* Hotel were ever trainer in the game has a room.  
+  * with lake behind where everybody can relax  
+* Smogon University (where the player can find tips to beat the game)  
+* Battle Arena (where the tournament is held)  
+* House of "Programmer JimB" (here the player can find informations about the game (i.e. version nr))  
+  
 ### Intro:  
   
 The player is waked by his/her friends, that they just arrived at the island.  
