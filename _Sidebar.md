@@ -3,5 +3,6 @@
 * [[Script]]
 * [[Trainers]]
 * [[Add and Change Maps]]
+* [[Add and Change Tilesets]]
 * [[New Functions]]
 * [[Use Git]]
