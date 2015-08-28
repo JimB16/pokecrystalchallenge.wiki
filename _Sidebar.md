@@ -2,6 +2,7 @@
 * [[Link Collection]]
 * [[Script]]
 * [[Trainers]]
+* [[Add and Change PkmnTeams]]
 * [[Add and Change Maps]]
 * [[Add and Change Tilesets]]
 * [[New Functions]]
