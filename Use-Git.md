@@ -1,3 +1,5 @@
+git clone git://github.com/JimB16/pokecrystalchallenge  .git pokecrystalchallenge  
+  
 http://guides.railsgirls.com/github/<br>
 git status<br>
 git add<br>
