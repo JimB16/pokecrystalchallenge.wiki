@@ -1,1 +1,2 @@
-Here is the to add PkmnTeam:  
+Files to change:  
+* data/battle_tower.asm  
