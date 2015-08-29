@@ -1,11 +1,12 @@
 git clone git://github.com/JimB16/pokecrystalchallenge.git pokecrystalchallenge  
   
 http://guides.railsgirls.com/github/<br>
-git status<br>
+git status  
+* git status -uno  
 git add<br>
-git add -u  
+* git add -u  
 git commit -m "first commit"<br>
-git remote add origin https://github.com/username/rails-girls.git<br>
+git remote add origin https://github.com/username/_.git<br>
 git push -u origin master  
   
 https://help.github.com/articles/syncing-a-fork/  
