@@ -13,3 +13,7 @@ https://help.github.com/articles/syncing-a-fork/
 git fetch upstream  
 git checkout master  
 git merge upstream/master  
+  
+git clone git://github.com/foo/bar.git  
+cd bar  
+git submodule update --init --recursive  
