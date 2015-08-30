@@ -5,5 +5,6 @@
 * [[Add and Change PkmnTeams]]
 * [[Add and Change Maps]]
 * [[Add and Change Tilesets]]
+* [[Add and Change Trainers]]
 * [[New Functions]]
 * [[Use Git]]
