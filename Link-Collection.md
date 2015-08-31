@@ -11,6 +11,7 @@
   * http://www.smogon.com/tiers/oldgen/resources
   * http://www.smogon.com/forums/threads/as-promised-thisisbob-think-of-it-as-my-guide-part-2-long.65122/
   * http://www.smogon.com/forums/threads/part-6-complete-guide-to-battling-and-team-building-idiot-proof.3447576/
+  * http://www.smogon.com/forums/threads/part-8-team-evolution-continued.3469554/
 * MoveSets
   * http://www.gamefaqs.com/gbc/375087-pokemon-crystal-version/faqs/13668
   * http://www.smogon.com/dex/gs/pokemon/
