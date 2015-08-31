@@ -14,4 +14,8 @@
 * MoveSets
   * http://www.gamefaqs.com/gbc/375087-pokemon-crystal-version/faqs/13668
   * http://www.smogon.com/dex/gs/pokemon/
-* [Pokémon GSC Competitive Guide - Episode 2: General Aspects of the Metagame (YT)](https://www.youtube.com/watch?v=cK48b26E_eQ)
+* Pokémon GSC Competitive Guide
+  * [Pokémon GSC Competitive Guide - Episode 1: GSC Mechanics (YT)](https://www.youtube.com/watch?v=37l5enD7-z0)
+  * [Pokémon GSC Competitive Guide - Episode 2: General Aspects of the Metagame (YT)](https://www.youtube.com/watch?v=cK48b26E_eQ)
+  * [Pokémon GSC Competitive Guide - Episode 3: OU Tier Threats Part 1 (YT)](https://www.youtube.com/watch?v=khfN6o80JFw)
+  * [Pokémon GSC Competitive Guide - Episode 4: OU Tier Threats Part 2  (YT)](https://www.youtube.com/watch?v=IVzJEa2YYSU)
