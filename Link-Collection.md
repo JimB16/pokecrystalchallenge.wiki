@@ -20,3 +20,4 @@
   * [Pokémon GSC Competitive Guide - Episode 2: General Aspects of the Metagame (YT)](https://www.youtube.com/watch?v=cK48b26E_eQ)
   * [Pokémon GSC Competitive Guide - Episode 3: OU Tier Threats Part 1 (YT)](https://www.youtube.com/watch?v=khfN6o80JFw)
   * [Pokémon GSC Competitive Guide - Episode 4: OU Tier Threats Part 2  (YT)](https://www.youtube.com/watch?v=IVzJEa2YYSU)
+  * https://www.youtube.com/user/Youss17lgx/playlists
