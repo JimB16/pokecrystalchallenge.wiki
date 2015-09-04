@@ -6,5 +6,6 @@
 * [[Add and Change Maps]]
 * [[Add and Change Tilesets]]
 * [[Add and Change Trainers]]
+* [[Change the AI]]
 * [[New Functions]]
 * [[Use Git]]
