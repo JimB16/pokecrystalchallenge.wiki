@@ -1,4 +1,4 @@
-Code at [**macros/sound.asm**](../../blob/master/macros/sound.asm).
+Code at [**macros/sound.asm**](../../pokecrystalchallenge/blob/master/macros/sound.asm).
 
 ```
 00: 2call
