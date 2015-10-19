@@ -2,6 +2,7 @@
   * AIChooseMove:
 * battle/core.asm
   * Function3c12f: (callba AIChooseMove)
+  * Function3d517: (AI tries to find the Pkmn to switch to)
 * battle/ai/scoring.asm (AI_Basic:, ...)
 * battle/ai/items.asm
   * AI_SwitchOrTryItem:
