@@ -1,3 +1,15 @@
+*
+  * https://www.youtube.com/user/CALLOUSnarrates/videos
+  * https://www.youtube.com/user/SmogonU/videos
+  * https://www.youtube.com/user/OldGenArchives/videos
+  * https://github.com/Roughsketch/mdnds/wiki/NDS-Format
+  * http://rby2k10.proboards.com/thread/1886/state-rby-2k10-future-evaluation
+  * http://mount-silver.proboards.com/board/4/competitive-gsc
+  * https://web.archive.org/web/20120730063511/http://wiki.pokemon-online.eu/view/Category:2nd_Gen_OU_Analyses
+  * http://www.pokemonperfect.com/forums/index.php?forums/public-teams.9/
+  * https://gbatemp.net/threads/the-ultimate-nintendo-ds-rom-hacking-guide.291274/
+  * http://www.pokecommunity.com/showthread.php?t=289537
+  * http://www.romhack.me/tutorials/view/nds-pok-233mon-5th-generation-map-editing/
 * Other Hacks
   * https://github.com/xCrystal/pokecrystal__RTG_AIM
 * Images
