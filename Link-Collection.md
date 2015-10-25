@@ -17,7 +17,9 @@
 * GameBoy
   * http://bgb.bircd.org/pandocs.htm
 * General
+  * [A simplified history of Pokémon’s metagame part 1: Red and Blue](http://venturebeat.com/community/2011/04/27/the-pokemon-league-a-simplified-history-of-pokemons-metagame-part-1-rby/)
   * [A simplified history of Pokémon’s metagame part 2: Gold and Silver](http://venturebeat.com/community/2011/05/06/a-simplified-history-of-pokemons-metgame-part-2-gold-and-silver/)
+  * [A simplified history of Pokémon’s metagame part 3: Ruby and Sapphire](http://venturebeat.com/community/2011/05/15/a-simplified-history-of-pokemons-metgame-part-3-ruby-and-sapphire/)
   * [A simplified history of Pokemon's metagame part 6: X and Y](http://www.destructoid.com/blogs/StriderHoang/a-simplified-history-of-pok-mon-039-s-metagame-part-6-x-and-y-271159.phtml)
 * Analysis Metagame
   * http://www.smogon.com/gs/
